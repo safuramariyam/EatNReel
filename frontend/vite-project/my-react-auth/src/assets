@@ -1,0 +1,25 @@
+my-react-auth
+├── src
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── styles
+│   │   ├── theme.css
+│   │   ├── auth.css
+│   │   └── App.css
+│   ├── components
+│   │   ├── auth
+│   │   │   ├── UserLogin.jsx
+│   │   │   ├── UserRegister.jsx
+│   │   │   ├── PartnerLogin.jsx
+│   │   │   └── PartnerRegister.jsx
+│   │   └── shared
+│   │       ├── Button.jsx
+│   │       ├── Input.jsx
+│   │       └── FormLayout.jsx
+│   ├── routes
+│   │   └── AppRoutes.jsx
+│   └── assets
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
